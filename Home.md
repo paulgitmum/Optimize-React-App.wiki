@@ -13,5 +13,5 @@ Welcome to the Optimize-React-App wiki!
 ## _React.memo()_
 ### When a component is wrapped in React.memo(), React renders the component and memoizes the result.
 
-# _shouldComponentUpdate()_
+##  _shouldComponentUpdate()_
 ### Is the first real life cycle optimization method that we can leverage in React.It prevents unnecessary renders.
